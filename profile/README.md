@@ -28,5 +28,5 @@ Product Experience uses a test environment. Wallet Demo contains sample brands, 
 - [Website](https://trilema.com.tr)
 - [Blog](https://trilema.com.tr/blog)
 - [X](https://x.com/trilemawallet)
-- [LinkedIn](https://www.linkedin.com/company/trilema-wallet/)
+- [LinkedIn](https://www.linkedin.com/company/trilemawallet/)
 - [Email](mailto:contact@trioblockchainlabs.com)
