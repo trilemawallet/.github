@@ -1,43 +1,32 @@
+<p align="center">
+  <img src="./trilema-logo.svg" width="420" alt="Trilema" />
+</p>
+
 # Trilema
 
-**The next-generation ERC4337-powered self-custodial smart wallet.**  
-Fully decentralized, seamlessly integrated, and designed for effortless Web3 interactions.
+**Passkey-secured smart accounts for AI agents and branded embedded wallets.**
 
----
+Trilema combines passkey sign-in, self-custodial smart accounts and onchain permissions—so people can delegate bounded actions to AI agents, and businesses can embed branded wallet experiences.
 
-<img src="./trilema.png" width="100%" />
+## Products
 
----
+- **[Trilema for Agents](https://trilema.com.tr/)** — Let your AI invest and pay within limits you approve.
+- **[Trilema for Business](https://trilema.com.tr/business)** — Your brand. Your wallet. One integration.
+- **[Product Experience (Testnet)](https://buyukyavuz-trilema-com-tr.static.hf.space/#/)** — Explore the current Agents product in its test environment.
+- **[Wallet Demo](https://trilema.com.tr/demo)** — Try an interactive illustration of a branded embedded wallet.
 
-## Welcome to Trilema!
+Product Experience uses a test environment. Wallet Demo contains sample brands, assets and simulated actions; it creates no real account or transaction.
 
-Built on **ERC4337** standards, Trilema redefines decentralized wallets with advanced account abstraction and unmatched ease of use. Experience complete self-custody, frictionless transactions, and a **user-friendly interface**—all while maintaining Ethereum-level security and decentralization.
+## Developers
 
----
+- [Documentation](https://trilema.com.tr/docs)
+- [Pricing](https://trilema.com.tr/pricing)
+- [Talk to us](https://trilema.com.tr/business#contact)
 
-## What Trilema Offers?
+## Follow Trilema
 
-- 🔑 **True Self-Custody**  
-  Full ownership of your keys with zero centralized intermediaries.
-
-- ⚡ **ERC4337-Powered Smart Accounts**  
-  Automate transactions, batch actions, and customize workflows with next-gen account abstraction.
-
-- 🚀 **Gasless & One-Click Interactions**  
-  Enjoy seamless, user-friendly transactions—no gas fees, no complexity.
-
-- 📜 **Onchain Identity & Programmability**  
-  Build decentralized identities (DIDs) and enable smart contract automation.
-
-- 🔗 **Human-Friendly Names**  
-  Replace cryptic addresses with intuitive names using Trilema’s Native Name System.
-
-- 🔄 **Transparent Onchain History**  
-  Audit every transaction with immutable, fully verifiable records.
-
----
-
-## Follow Us:
-
-- **Website**: [https://trilema.io](https://trilema.io)
-- **Twitter**: [https://x.com/trilemawallet](https://x.com/trilemawallet)
+- [Website](https://trilema.com.tr)
+- [Blog](https://trilema.com.tr/blog)
+- [X](https://x.com/trilemawallet)
+- [LinkedIn](https://www.linkedin.com/company/trilema-wallet/)
+- [Email](mailto:contact@trioblockchainlabs.com)
